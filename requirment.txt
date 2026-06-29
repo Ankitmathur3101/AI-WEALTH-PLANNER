@@ -1,0 +1,57 @@
+# =========================
+# Core App
+# =========================
+streamlit==1.37.1
+
+# =========================
+# LangChain Ecosystem
+# =========================
+langchain==0.2.11
+langchain-community==0.2.10
+langchain-core==0.2.28
+
+# =========================
+# Vector Database
+# =========================
+chromadb==0.5.5
+
+# =========================
+# Embeddings Model
+# =========================
+sentence-transformers==3.0.1
+
+# Required backend for embeddings
+transformers==4.43.3
+torch>=2.2.0
+
+# =========================
+# Document Loaders
+# =========================
+pypdf==4.3.1
+
+# LangChain PDF/TXT loaders
+unstructured==0.15.9
+
+# =========================
+# LLM Interface (Ollama)
+# =========================
+ollama==0.3.3
+
+# =========================
+# Utility Libraries
+# =========================
+numpy==1.26.4
+pandas==2.2.2
+
+# For calculations tool in agent
+numexpr==2.10.1
+
+# =========================
+# Environment & Helpers
+# =========================
+python-dotenv==1.0.1
+
+# =========================
+# Optional but useful
+# =========================
+tqdm==4.66.5
